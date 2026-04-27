@@ -1,0 +1,208 @@
+/* Imported Font style- ROBOTO */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+}
+
+.background-content{
+   background: url(https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Homepage-Promo-Model-3-Desktop-US-CA-MX.jpg);
+   height: 80vh;
+   background-position: center;
+   background-size: cover;
+   display: flex;
+   flex-direction: column;
+}
+
+.nav{
+    padding: 0 34px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.logo{
+    width: 125px;
+    height: 60px;
+    display: flex;
+    color: rgb(0, 0, 0);
+}
+
+.middle-content ul{
+    display: flex;
+    list-style-type: none;
+    height: 60px;
+    gap: 20px;
+}
+
+.middle-content ul li{
+    display: flex;
+    align-items: center;
+}
+
+.middle-content ul li a{
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    border-radius: 5px;
+    padding: 12px 6px;
+}
+
+.middle-content ul li a:hover{
+    background-color: rgb(238, 236, 236);
+    cursor: pointer;
+}
+
+.icons {
+    color: rgb(0, 0, 0);
+    display: flex;
+    align-items: center;
+    height: 60px;
+    gap: 15px;
+}
+
+.icons :hover{
+    cursor: pointer;
+    background-color:rgb(238, 236, 236);
+    padding: 5px 5px;
+    border-radius: 10px;
+}
+
+.main-content{
+    color: white;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    margin: 50px 0 0 0;
+}
+
+.main-content h1{
+    font-size: 55px;
+}
+
+.main-content a{
+    color: white;
+    font-size: 20px;
+    text-underline-offset: 7px;
+}
+
+.main-content p{
+    font-size: 18px;
+}
+
+.blue-B{
+background-color: rgb(64, 115, 191);
+color: white;
+}
+
+.white-B{
+background-color: white;
+color: rgb(0, 0, 0);
+}
+
+.blue-B,.white-B{
+    padding: 10px 50px;
+    text-decoration: none;
+    border-radius: 5px;
+    width: 100px;
+    height: 25px;
+    text-align: center;
+}
+
+.buttons{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.blue-B:hover{
+    background-color: rgb(43, 107, 204);
+}
+
+.white-B:hover{
+         background-color: rgb(201, 195, 186);
+}
+
+.carousel{
+display: flex;
+gap: 25px;
+margin: 25px;
+}
+
+.card {
+     width: 450px;
+     height: 350px;
+     display: flex;
+     justify-content: space-between;
+     flex-direction: column;
+     border-radius: 15px;
+     color: white;
+     padding: 15px;
+     margin-top: 30px;
+}
+
+.primary{
+    background-color: rgb(64, 115, 191);
+    color: white;
+    width: 100px;
+    height: 30px;
+    border: none;
+    border-radius: 35px;
+    cursor: pointer;
+}
+
+.primary:hover{
+    background-color: rgb(43, 107, 204);
+}
+
+.secondary{
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+    width: 100px;
+    height: 30px;
+    border: none;
+    border-radius: 35px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.secondary:hover{
+        background-color: rgb(201, 195, 186);
+}
+
+
+.car-1{
+    background: url(https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Homepage-Vehicle-Card-Model-Y-Desktop-US-Snow.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.car-2{
+    background: url(https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Homepage-Card-Model-3-Desktop-US_PR_MX.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.car-3{
+    background: url(https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Homepage-Card-Model-X-Desktop-US_PR_MX.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.car-4{
+    background: url(https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Homepage-Card-Model-S-Desktop-US-v3.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.footer{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.footer a{
+    color: #5c5e62;
+    text-decoration: none;
+    margin-bottom: 15px;
+}
